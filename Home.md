@@ -65,7 +65,7 @@ At Coral Academy, there is a dedicated Trust and Safety team for maintaining a s
 Serious about Privacy Concerns
 
 At Coral Academy, we prioritize transparency and safeguarding your privacy. Our [privacy policy](https://docs.google.com/document/d/1jfNjcjpiGahRXMcUUQ2EkcUQd1lZWo6httRB2t9wrRI/edit) clearly states the information we collect from you, how we utilize that information, and the options you have in controlling the use of your personal data. Our commitment to compliance ensures that children's privacy is respected and maintained throughout their interactions with Coral Academy.
-General Online Safety Practices
+## General Online Safety Practices
 
 It is important for either you or a responsible adult designated by you to monitor your learner's participation in Coral Academy classes. Learners engage with teachers and fellow learners through group video chats, by unmuting or by posting and commenting within the Coral Academy classroom.
 
